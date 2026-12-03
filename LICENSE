@@ -1,0 +1,15 @@
+VaultStatement Pro — Proprietary Commercial Software License (EULA)
+Copyright (c) 2026 VaultStatement. All rights reserved.
+
+1. PURPOSE OF THIS REPOSITORY
+This repository serves exclusively as the official public binary distribution hub, cryptographic checksum registry, documentation portal, and issue tracker for VaultStatement Pro. VaultStatement Pro is proprietary, closed-source commercial software; no source code license is granted.
+
+2. FREE SANDBOX & PRO SUBSCRIPTION
+- Users may evaluate VaultStatement Pro free of charge using the built-in 15-row / 1-page sandbox mode on both the Web Sandbox and `VaultStatement.exe`.
+- Unlimited transaction rows, unlimited PDF pages, and commercial batch exports require a valid hardware-bound `VSGL2.*` Pro license key.
+
+3. ZERO-CLOUD PRIVACY GUARANTEE
+VaultStatement Pro parses PDF bank statements and burns redactions 100% locally on the user's device. Zero statement files, account numbers, or transaction records are transmitted to external servers.
+
+4. RESTRICTIONS
+Reverse engineering, decompilation, binary modification, or unauthorized license sharing is strictly prohibited.
