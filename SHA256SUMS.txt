@@ -1,10 +1,1 @@
-# VaultStatement Pro v2.0.1 — Official Cryptographic Checksums (2026-12-03)
-
-## SHA-256
-5F5994D79C275EA55E4BE1A729244323AF92D31F63C95D95E9636DC1C6580891  VaultStatement.exe
-
-## MD5
-B5E6F944F06F8FCB9C721B6B527C14E5  VaultStatement.exe
-
-## File Size
-917028 bytes (895.5 KB)  VaultStatement.exe  (Windows 10/11 64-bit Standalone — .QBO / .OFX / .XLSX / .CSV / Redactor)
+596f2294dd688e7f24f3c4d5f74e08cbaeddc18e1e546dbb866f9e535a5f55f5  VaultStatement.exe

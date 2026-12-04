@@ -1,8 +1,8 @@
-# VaultStatement Pro (`v2.0.1`) — 100% Offline PDF Bank Statement Converter & Zero-Trace Redactor
+﻿# VaultStatement Pro (`v2.0.2`) — 100% Offline PDF Bank Statement Converter & Zero-Trace Redactor
 
 <p align="center">
   <a href="https://app.vaultstatement.workers.dev">
-    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.0.1 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
+    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.0.2 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 **VaultStatement Pro** is a **zero-cloud, air-gapped desktop utility** (`895.5 KB` standalone Windows 64-bit executable + live in-browser WebAssembly/Canvas sandbox) that converts and audits bank statements **100% locally on your machine** (`0 bytes` uploaded to any server).
 
-### Key Capabilities (`v2.0.1`)
+### Key Capabilities (`v2.0.2`)
 - **Direct Global Accounting Feeds:**
   - **Intuit QuickBooks Web Connect (`.QBO`):** Strict `OFX 1.02 USASCII/1252` specification with deterministic `FITID <= 32` transaction deduplication.
   - **Xero, Sage, FreeAgent, Odoo & Wave (`.OFX`):** Clean `OFX 2.2 UTF-8 XML` feeds with embedded `SHA-256` audit trail hashes supporting **UK HMRC Making Tax Digital (MTD)**, **EU GoBD**, and **Japan NTA e-Bunsho**.
@@ -35,13 +35,13 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 ---
 
-## Official Download & Cryptographic Checksum (`v2.0.1`)
+## Official Download & Cryptographic Checksum (`v2.0.2`)
 
 > **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (includes an unlimited-time 15-row / 1-page free sandbox mode; unlimited Pro plans start at `$9/mo` or `$29/yr`).
 
 | Binary | Platform | Size | `MD5` | `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable) | `895.5 KB` (`917,028 B`) | `B5E6F944F06F8FCB9C721B6B527C14E5` | `5F5994D79C275EA55E4BE1A729244323AF92D31F63C95D95E9636DC1C6580891` |
+| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable) | `895.5 KB` (`917,028 B`) | `B5E6F944F06F8FCB9C721B6B527C14E5` | `596F2294DD688E7F24F3C4D5F74E08CBAEDDC18E1E546DBB866F9E535A5F55F5` |
 
 Verify locally in Windows PowerShell:
 ```powershell
@@ -64,3 +64,4 @@ Because `VaultStatement.exe` is an ultra-compact (`895 KB`) standalone 64-bit na
 ## Support & Feature Requests
 - **GitHub Issues:** Open an issue in this repository to request support for a new bank statement layout (attach only synthetic or pixel-redacted sample PDFs).
 - **24/7 Support:** `vaultstatement.help@gmail.com` • Telegram [`@vault_statement_support_bot`](https://t.me/vault_statement_support_bot)
+
