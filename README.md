@@ -43,7 +43,7 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 | Binary | Platform | Size | `MD5` | `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.0 MB` (`3,116,068 B`) | `E905F1AFE6C9D481FB81F6DFC5DC29CD` | `3A8A0E2C99BDF54B5AD699A4964DA70012E7C83ADFEDABD2878BCC44014BB75C` |
+| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.0 MB` (`3,118,628 B`) | `597FAB8349E06D1F0CCEFF3F29A07F16` | `B8DF8032B12157F8129EF01B5454A0FE827D49D25E5BB6839A3DB9BA1E40978D` |
 
 Verify locally in Windows PowerShell:
 ```powershell

@@ -1,9 +1,9 @@
 ## VaultStatement Pro v2.2.0 — Regex Order/Invoice Extractor (VLOOKUP) & Reconciliation Audit Watch
 
 - **Release Date:** 2026-12-08
-- **Binary:** `VaultStatement.exe` (Windows 64-bit Pure Rust Native `x86-64`, `3.0 MB` / `3,116,068 B`)
-- **SHA-256:** `3A8A0E2C99BDF54B5AD699A4964DA70012E7C83ADFEDABD2878BCC44014BB75C`
-- **MD5:** `E905F1AFE6C9D481FB81F6DFC5DC29CD`
+- **Binary:** `VaultStatement.exe` (Windows 64-bit Pure Rust Native `x86-64`, `3.0 MB` / `3,118,628 B`)
+- **SHA-256:** `B8DF8032B12157F8129EF01B5454A0FE827D49D25E5BB6839A3DB9BA1E40978D`
+- **MD5:** `597FAB8349E06D1F0CCEFF3F29A07F16`
 
 ### What's New in v2.2.0
 - **1-Click & Custom Regex Order / Invoice / Payout ID Extractor (Column D for VLOOKUP & XLOOKUP):** Automatically extracts Invoice numbers (`#INV-...`, `PO-...`), Stripe/PayPal Payout IDs (`ST-...`, `PY-...`), Shopify/Square Order codes, ACH/Wire Trace IDs, or any custom linear-time Regex capture group directly into **Column D (`Extracted ID`)** of Excel (`.xlsx`) and CSV exports — positioned to the left of Description and Amount columns so classic Excel `VLOOKUP` and `XLOOKUP` work out of the box.
