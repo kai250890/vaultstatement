@@ -1,8 +1,8 @@
-﻿# VaultStatement Pro (`v2.2.0`) — 100% Offline Pure Native x64 PDF Bank Statement Converter, Regex ID Extractor & Zero-Trace Redactor
+﻿# VaultStatement Pro (`v2.2.1`) — 100% Offline Pure Native x64 PDF Bank Statement Converter, Regex ID Extractor & Zero-Trace Redactor
 
 <p align="center">
   <a href="https://app.vaultstatement.workers.dev">
-    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.2.0 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
+    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.2.1 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
   </a>
 </p>
 
@@ -18,10 +18,11 @@
 
 Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line PDF bank statements when historical bank feeds expire — yet uploading raw client bank statements to cloud AI converters creates severe **privacy, GDPR, SOC 2, and client-confidentiality risks**.
 
-**VaultStatement Pro (`v2.2.0`)** is a **pure native x86-64 compiled, zero-cloud desktop utility** (`3.0 MB` standalone Windows 64-bit executable — zero `.NET` / zero runtime dependencies + interactive in-browser sandbox) that converts and audits bank statements **100% locally on your machine** (`0 bytes` uploaded to any server).
+**VaultStatement Pro (`v2.2.1`)** is a **pure native x86-64 compiled, zero-cloud desktop utility** (`3.0 MB` standalone Windows 64-bit executable — zero `.NET` / zero runtime dependencies + interactive in-browser sandbox) that converts and audits bank statements **100% locally on your machine** (`0 bytes` uploaded to any server).
 
-### Key Capabilities (`v2.2.0`)
-- **Regex Order / Invoice / Payout ID Extractor (`Column D` for `VLOOKUP` & `XLOOKUP`):** 1-click presets (`#INV-...`, `PO-...`, Stripe/PayPal Payouts, Shopify/Square Orders, ACH/Wire Trace) + Custom Regex capture groups with persistent local configuration.
+### Key Capabilities (`v2.2.1`)
+- **1-Cent (`$0.01`) Balance Audit & Live Quick-Filter Watch Bar:** Pinpoints even a `$0.01` running-balance rounding slip with red row highlights, exact delta badges (`⚠ Off +$0.01`), a 1-click Discrepancy Trap demo, and 1-click quick-filter chips for **Discrepancies**, **Bank Fees**, **Interest**, **Refunds/Chargebacks**, and **Extracted IDs**.
+- **Regex Order / Invoice / Payout ID Extractor (`Column D` for `VLOOKUP` & `XLOOKUP`):** Precision presets (`#INV-...`, `PO-...`, Stripe/PayPal Payouts, Shopify/Square Orders, ACH/Wire Trace) that auto-filter matching rows on selection without PII-masking collisions on long Invoice IDs, plus saved default configuration right on the landing screen.
 - **Pure Native x86-64 Engine:** Compiled directly to stripped 64-bit machine code for instant startup, rock-solid integrity, and **22–28% faster** multi-thousand-row parsing and Excel generation.
 - **Direct Global Accounting Feeds:**
   - **Intuit QuickBooks Web Connect (`.QBO`):** Strict `OFX 1.02 USASCII/1252` specification with deterministic `FITID <= 32` transaction deduplication.
@@ -37,13 +38,13 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 ---
 
-## Official Download & Cryptographic Checksum (`v2.2.0`)
+## Official Download & Cryptographic Checksum (`v2.2.1`)
 
 > **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (includes an unlimited-time 15-row / 1-page free sandbox mode; unlimited Pro plans start at `$9/mo` or `$29/yr`).
 
 | Binary | Platform | Size | `MD5` | `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.0 MB` (`3,118,628 B`) | `597FAB8349E06D1F0CCEFF3F29A07F16` | `B8DF8032B12157F8129EF01B5454A0FE827D49D25E5BB6839A3DB9BA1E40978D` |
+| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.0 MB` (`3,129,380 B`) | `7E8DD3B86B2C698001394A02C82398C3` | `1322CF073437D0AE0F8770BBC641F410F6A91C322021259C7AA2B9A5EFFA018D` |
 
 Verify locally in Windows PowerShell:
 ```powershell
