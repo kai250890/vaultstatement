@@ -1,14 +1,14 @@
-﻿# VaultStatement Pro (`v2.2.1`) — 100% Offline Pure Native x64 PDF Bank Statement Converter, Regex ID Extractor & Zero-Trace Redactor
+﻿# VaultStatement Pro (`v2.3.0`) — 100% Offline Rust WebAssembly + Native x64 PDF Bank Statement Converter, UBL/CSV Invoice Reconciler & Zero-Trace Redactor
 
 <p align="center">
   <a href="https://app.vaultstatement.workers.dev">
-    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.2.1 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
+    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.3.0 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://app.vaultstatement.workers.dev"><strong>🌎 Launch Live 15-Row Browser Sandbox</strong></a> •
-  <a href="https://app.vaultstatement.workers.dev/VaultStatement.exe"><strong>⬇ Download VaultStatement.exe (3.0 MB)</strong></a> •
+  <a href="https://app.vaultstatement.workers.dev"><strong>🌎 Launch Full Offline Browser App (Free &lt;= 30 Rows + 2 Pro Exports)</strong></a> •
+  <a href="https://app.vaultstatement.workers.dev/VaultStatement.exe"><strong>⬇ Download VaultStatement.exe (3.2 MB)</strong></a> •
   <a href="https://github.com/kai250890/vaultstatement/releases/latest"><strong>📦 Official Releases & SHA-256</strong></a>
 </p>
 
@@ -18,9 +18,11 @@
 
 Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line PDF bank statements when historical bank feeds expire — yet uploading raw client bank statements to cloud AI converters creates severe **privacy, GDPR, SOC 2, and client-confidentiality risks**.
 
-**VaultStatement Pro (`v2.2.1`)** is a **pure native x86-64 compiled, zero-cloud desktop utility** (`3.0 MB` standalone Windows 64-bit executable — zero `.NET` / zero runtime dependencies + interactive in-browser sandbox) that converts and audits bank statements **100% locally on your machine** (`0 bytes` uploaded to any server).
+**VaultStatement Pro (`v2.3.0`)** runs **100% locally right in your browser on macOS, Windows, and Linux via Armored Rust WebAssembly** AND ships as a **pure native x86-64 Windows desktop executable** (`3.2 MB` standalone `.exe` — zero `.NET` / zero runtime dependencies) that converts and audits bank statements **100% offline** (`0 bytes` uploaded to any server).
 
-### Key Capabilities (`v2.2.1`)
+### Key Capabilities (`v2.3.0`)
+- **In-Browser Offline Rust WebAssembly + Generous Free Tier:** Drop real PDFs directly in your browser (macOS/Windows/Linux) or run the standalone Windows `.exe`. Statements with **`<= 30` rows export Excel & CSV 100% Free Forever**, plus **2 Free Full Pro Exports** (including `.QBO`, `.OFX` & `>30`-row statements).
+- **UBL 2.1 / Peppol / CII XML & Multilingual CSV Invoice-to-Bank Reconciler (`Tab 3`):** Cross-matches AP vendor bills, Credit Notes, and AR sales invoices (`.xml`, `.csv`, `.zip`) against your loaded PDF bank statement and generates a 3-sheet `_Invoice_Bank_Reconciliation.xlsx` audit workbook.
 - **1-Cent (`$0.01`) Balance Audit & Live Quick-Filter Watch Bar:** Pinpoints even a `$0.01` running-balance rounding slip with red row highlights, exact delta badges (`⚠ Off +$0.01`), a 1-click Discrepancy Trap demo, and 1-click quick-filter chips for **Discrepancies**, **Bank Fees**, **Interest**, **Refunds/Chargebacks**, and **Extracted IDs**.
 - **Regex Order / Invoice / Payout ID Extractor (`Column D` for `VLOOKUP` & `XLOOKUP`):** Precision presets (`#INV-...`, `PO-...`, Stripe/PayPal Payouts, Shopify/Square Orders, ACH/Wire Trace) that auto-filter matching rows on selection without PII-masking collisions on long Invoice IDs, plus saved default configuration right on the landing screen.
 - **Pure Native x86-64 Engine:** Compiled directly to stripped 64-bit machine code for instant startup, rock-solid integrity, and **22–28% faster** multi-thousand-row parsing and Excel generation.
@@ -38,13 +40,13 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 ---
 
-## Official Download & Cryptographic Checksum (`v2.2.1`)
+## Official Download & Cryptographic Checksum (`v2.3.0`)
 
-> **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (includes an unlimited-time 15-row / 1-page free sandbox mode; unlimited Pro plans start at `$9/mo` or `$29/yr`).
+> **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (free forever for statements `<= 30` rows + `2` complimentary Full Pro exports; unlimited Pro plans start at `$9/mo`, `$29/yr`, or `$69/yr` for 3 PCs).
 
 | Binary | Platform | Size | `MD5` | `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.0 MB` (`3,129,380 B`) | `7E8DD3B86B2C698001394A02C82398C3` | `1322CF073437D0AE0F8770BBC641F410F6A91C322021259C7AA2B9A5EFFA018D` |
+| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.2 MB` (`3,324,452 B`) | `E5036B4FC1E960B7793B8D488EACD8BA` | `47621D5643F0446F1C29E4EFBE724A3B1049A9F564B78F36A2D14790D39864A5` |
 
 Verify locally in Windows PowerShell:
 ```powershell
@@ -53,7 +55,7 @@ Get-FileHash .\VaultStatement.exe -Algorithm MD5
 ```
 
 ### Windows SmartScreen Note (First Launch)
-Because `VaultStatement.exe` is a compact (`3.0 MB`) standalone 64-bit native desktop binary with zero third-party installer bloatware:
+Because `VaultStatement.exe` is a compact (`3.2 MB`) standalone 64-bit native desktop binary with zero third-party installer bloatware:
 1. In Microsoft Edge Downloads, if prompted *"VaultStatement.exe isn't commonly downloaded"*, click **`•••` (More actions) ➔ Keep ➔ Show more ➔ Keep anyway**.
 2. On first launch, if Windows Defender SmartScreen appears, click **More info ➔ Run anyway** after verifying the `SHA-256` hash above.
 
