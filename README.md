@@ -1,8 +1,8 @@
-﻿# VaultStatement Pro (`v2.3.0`) — 100% Offline Rust WebAssembly + Native x64 PDF Bank Statement Converter, UBL/CSV Invoice Reconciler & Zero-Trace Redactor
+﻿# VaultStatement Pro (`v2.3.1`) — 100% Offline Rust WebAssembly + Native x64 PDF Bank Statement Converter, UBL/CSV Invoice Reconciler & Zero-Trace Redactor
 
 <p align="center">
   <a href="https://app.vaultstatement.workers.dev">
-    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.3.0 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
+    <img src="./assets/og-intl.png" alt="VaultStatement Pro v2.3.1 — Offline PDF Bank Statement to QuickBooks, Xero & Excel" width="100%" />
   </a>
 </p>
 
@@ -18,9 +18,10 @@
 
 Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line PDF bank statements when historical bank feeds expire — yet uploading raw client bank statements to cloud AI converters creates severe **privacy, GDPR, SOC 2, and client-confidentiality risks**.
 
-**VaultStatement Pro (`v2.3.0`)** runs **100% locally right in your browser on macOS, Windows, and Linux via Armored Rust WebAssembly** AND ships as a **pure native x86-64 Windows desktop executable** (`3.2 MB` standalone `.exe` — zero `.NET` / zero runtime dependencies) that converts and audits bank statements **100% offline** (`0 bytes` uploaded to any server).
+**VaultStatement Pro (`v2.3.1`)** runs **100% locally right in your browser on macOS, Windows, and Linux via Armored Rust WebAssembly** AND ships as a **pure native x86-64 Windows desktop executable** (`3.2 MB` standalone `.exe` — zero `.NET` / zero runtime dependencies) that converts and audits bank statements **100% offline** (`0 bytes` uploaded to any server).
 
-### Key Capabilities (`v2.3.0`)
+### Key Capabilities (`v2.3.1`)
+- **Automatic Dual-Slot Pairing (`1 Key = 1 Desktop .exe + 1 Web Browser`):** Paste your `VSGL2.*` key into both the Windows `.exe` and your Web Browser to bind `[1 Desktop .exe + 1 Web Browser]` per seat at zero extra cost (plus up to `3` automatic browser transfers with instant old-browser revocation, and a monitor-plug stable 3-layer Web ID).
 - **In-Browser Offline Rust WebAssembly + Generous Free Tier:** Drop real PDFs directly in your browser (macOS/Windows/Linux) or run the standalone Windows `.exe`. Statements with **`<= 30` rows export Excel & CSV 100% Free Forever**, plus **2 Free Full Pro Exports** (including `.QBO`, `.OFX` & `>30`-row statements).
 - **UBL 2.1 / Peppol / CII XML & Multilingual CSV Invoice-to-Bank Reconciler (`Tab 3`):** Cross-matches AP vendor bills, Credit Notes, and AR sales invoices (`.xml`, `.csv`, `.zip`) against your loaded PDF bank statement and generates a 3-sheet `_Invoice_Bank_Reconciliation.xlsx` audit workbook.
 - **1-Cent (`$0.01`) Balance Audit & Live Quick-Filter Watch Bar:** Pinpoints even a `$0.01` running-balance rounding slip with red row highlights, exact delta badges (`⚠ Off +$0.01`), a 1-click Discrepancy Trap demo, and 1-click quick-filter chips for **Discrepancies**, **Bank Fees**, **Interest**, **Refunds/Chargebacks**, and **Extracted IDs**.
@@ -40,13 +41,13 @@ Accountants, CPAs, bookkeepers, and business owners regularly receive multi-line
 
 ---
 
-## Official Download & Cryptographic Checksum (`v2.3.0`)
+## Official Download & Cryptographic Checksum (`v2.3.1`)
 
-> **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (free forever for statements `<= 30` rows + `2` complimentary Full Pro exports; unlimited Pro plans start at `$9/mo`, `$29/yr`, or `$69/yr` for 3 PCs).
+> **Note:** This repository is the official **public binary distribution, checksum verification, and issue tracker** for VaultStatement Pro. VaultStatement Pro is proprietary commercial software (free forever for statements `<= 30` rows + `2` complimentary Full Pro exports; unlimited Pro plans start at `$9/mo`, `$29/yr`, or `$69/yr` for 3 PCs — each seat includes `[1 Desktop .exe + 1 Web Browser]`).
 
 | Binary | Platform | Size | `MD5` | `SHA-256` |
 | :--- | :--- | :--- | :--- | :--- |
-| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.2 MB` (`3,324,452 B`) | `E5036B4FC1E960B7793B8D488EACD8BA` | `47621D5643F0446F1C29E4EFBE724A3B1049A9F564B78F36A2D14790D39864A5` |
+| [`VaultStatement.exe`](https://app.vaultstatement.workers.dev/VaultStatement.exe) | Windows 10/11 (64-bit, Portable Native) | `3.2 MB` (`3,329,060 B`) | `7948B62209656206982264ABDEF18BA4` | `67DB409DD5059A8FF49BB77C2A209A22137F49907B536E06CABB93AA6CE2C7F0` |
 
 Verify locally in Windows PowerShell:
 ```powershell
